@@ -1,0 +1,305 @@
+/* V24 slim LP (2026-11-17): half-length page, entry course first, consultation CTA.
+   Loaded last. Earlier files set `main .section p:not(...)` at high specificity,
+   so paragraph rules here are scoped with #main or a section id. */
+
+/* ---------- Secondary button (個別見学・相談会) ---------- */
+.button.button-outline{background:#fff;color:var(--brand-navy);border:2px solid var(--brand-navy);box-shadow:0 4px 0 #c5cce0}
+.button.button-outline:hover{background:#eef1f8}
+.button.button-outline .button-arrow{background:var(--brand-navy);color:#fff}
+
+/* ---------- First view: NHK and track record ---------- */
+.trust-bar{display:grid;grid-template-columns:1.3fr 1fr 1.12fr;align-items:stretch;background:var(--brand-navy);color:#fff}
+.trust-bar>p{margin:0;display:flex;align-items:center;justify-content:center;gap:5px;padding:10px 5px;line-height:1.2;min-width:0}
+.trust-bar>p+p{border-left:1px solid #ffffff33}
+.trust-bar .trust-media{background:var(--brand-red)}
+.trust-media .guide-icon{width:28px;height:28px;color:#fff}
+.trust-media .guide-icon .accent{stroke:#ffd9a8}
+.trust-media span{display:flex;flex-direction:column}
+.trust-bar small{font-size:10px;line-height:1.4;color:#e9edf8;font-weight:400;white-space:nowrap}
+.trust-media b{font-size:15px;font-weight:800;letter-spacing:.02em;white-space:nowrap}
+.trust-stat b{font:800 21px/1 Arial,var(--sans);letter-spacing:-.04em;white-space:nowrap}
+.trust-stat span{display:flex;flex-direction:column;font-size:13px;font-weight:700}
+@media(max-width:359px){.trust-media b{font-size:13px}.trust-media .guide-icon{width:22px;height:22px}.trust-stat b{font-size:18px}.trust-stat span{font-size:11px}.trust-bar small{font-size:9px}}
+
+/* ---------- Tighter vertical rhythm for the shorter page ---------- */
+#main .section{padding-top:40px;padding-bottom:40px}
+#main .section-title{margin-bottom:18px;padding-top:6px}
+#main .section-title>.eyebrow{margin-bottom:12px}
+
+/* ---------- 01 About ---------- */
+.learner-chips{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+#about .learner-chips li{display:flex;flex-direction:column;justify-content:center;gap:2px;padding:9px 6px;background:var(--paper);border:1px solid var(--line);border-radius:4px;margin:0;text-align:center;line-height:1.45}
+.learner-chips b{font-size:12px;color:var(--brand-navy)}
+.learner-chips span{font-size:10px;color:var(--muted)}
+#about .beginner-highlight+.fine{margin-bottom:0}
+
+/* ---------- 02 Graduates ---------- */
+#main #graduate .voices-lead{font-size:15px;line-height:1.85;margin:0 0 18px}
+.voice-list{display:grid;gap:14px}
+#graduate .voice.voice-card{background:#fffdf8;border:1px solid #e2d6c2;border-radius:6px;padding:18px 16px 2px;box-shadow:0 2px 0 #eadfcd}
+#graduate .voice-card .voice-head{gap:12px;align-items:flex-start}
+#graduate .voice-card .voice-head img{width:76px;height:90px;flex-shrink:0;border-radius:38px 38px 6px 6px;box-shadow:3px 3px 0 #d7dfc7;object-position:center 25%}
+#graduate .voice-card:nth-child(even) .voice-head img{border-radius:6px 38px 38px 6px;box-shadow:-3px 3px 0 #eed4bd}
+.voice-meta{min-width:0;flex:1}
+#main #graduate .voice-meta p{margin:0}
+#main #graduate .voice-meta .voice-name{font-family:var(--gentle-serif);font-size:19px;font-weight:700;color:var(--brand-navy);line-height:1.4}
+.voice-name span{font-size:12px;margin-left:4px;font-weight:500}
+.voice-path{margin:6px 0 0;display:grid;gap:4px}
+.voice-path>div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;align-items:start}
+.voice-path dt{font-size:10px;font-weight:700;text-align:center;padding:2px 0;border-radius:3px;background:#ebe7de;color:#4b5559;line-height:1.5;margin-top:1px}
+.voice-path .now dt{background:var(--brand-navy);color:#fff}
+.voice-path dd{margin:0;font-size:13px;line-height:1.55;color:var(--ink)}
+.voice-path .now dd{font-weight:700;color:var(--brand-navy)}
+#graduate .voice-card h3{font-size:16px;line-height:1.7;margin:12px 0 0}
+#graduate .voice-card .story-details{border-top:1px dashed #d8cdb9;margin:8px 0 0}
+#graduate .voice-card .story-details>summary{padding:12px 28px 12px 0;font-size:13px}
+#main #graduate .voice-card .story-details p{font-size:15px;line-height:1.9}
+
+/* ---------- Section CTA (資料請求＋見学・相談会) ---------- */
+.section-cta{margin:26px 0 0;padding:18px 16px;background:#fff;border:1px solid #e2dccd;border-top:3px solid var(--brand-red);border-radius:4px;display:grid;gap:12px;text-align:center}
+#main .section-cta p.section-cta-lead{font-family:var(--gentle-serif);font-size:17px;font-weight:700;color:var(--brand-navy);margin:0;line-height:1.6}
+.section-cta .button{min-height:54px;font-size:15px}
+#main .section-cta small{display:block;font-size:12px;line-height:1.7}
+
+/* ---------- 03 Learning ---------- */
+.learn-steps{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:10px}
+#learning .learn-steps li{display:grid;grid-template-columns:32px 40px minmax(0,1fr);gap:10px;align-items:center;background:var(--white);border:1px solid #c3ccbd;border-radius:4px;padding:12px;position:relative;margin:0}
+.learn-steps .guide-icon{width:40px;height:40px;margin:0}
+.learn-steps b{display:block;font-size:16px;color:var(--brand-navy);line-height:1.5}
+#learning .learn-steps div>span{display:block;font-size:13px;line-height:1.7;color:#3d4b51}
+.learn-steps li:not(:last-child)::after{content:"";position:absolute;left:27px;bottom:-11px;height:10px;border-left:2px solid #b5c2ad}
+.learn-photo{margin:0}
+.learn-photo img{width:100%;aspect-ratio:2.1;object-fit:cover;border-radius:4px;box-shadow:4px 5px 0 #cbd9bd}
+.learn-photo figcaption{font-size:12px;font-weight:700;color:var(--brand-navy);margin-top:12px;text-align:center}
+
+/* ---------- 04 Course: entry course, price, 180h simulation ---------- */
+#course .section-title h2.course-title{font-family:var(--gentle-serif);font-size:28px;line-height:1.6;color:var(--brand-navy);font-weight:700;letter-spacing:.02em}
+.course-title em{font-style:normal;color:var(--brand-red);font-family:Arial,var(--sans);font-weight:800;font-size:1.3em;letter-spacing:-.02em}
+.course-main{border:2px solid var(--brand-navy);border-radius:6px;background:var(--white);overflow:hidden;scroll-margin-top:24px}
+.course-main .course-image{width:100%;aspect-ratio:1.3;object-fit:cover;object-position:center 12%;margin:0}
+.course-main-body{padding:18px 16px 4px}
+.course-main h3.icon-heading{display:flex;align-items:center;font-size:21px;color:var(--brand-navy);margin:10px 0 8px;line-height:1.5}
+.course-main h3.icon-heading>.guide-icon{width:28px;height:28px;margin-right:6px}
+#main .course-main .course-lead{font-size:15px;line-height:1.85;margin:0 0 16px}
+.price-box{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:4px 14px;background:#fbf2ee;border:1px solid #f0d3ca;border-radius:4px;padding:14px;margin:0 0 12px}
+#main .price-box p{margin:0}
+#main .price-box .price-label{grid-row:1/3;font-size:12px;font-weight:700;color:#fff;background:var(--brand-red);border-radius:3px;padding:6px 8px;line-height:1.4}
+#main .price-box .price-value{font-size:18px;font-weight:700;color:var(--brand-navy);line-height:1.1}
+.price-value b{font:800 46px/1 Arial,var(--sans);letter-spacing:-.03em;color:var(--brand-red);margin-right:2px}
+#main .price-value small{font-size:12px;color:var(--muted);font-weight:400;margin-left:2px}
+#main .price-box .price-note{font-size:12px;line-height:1.7;color:#4b5559}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}
+.hours-grid>div{border:1px solid var(--line);border-radius:4px;padding:9px 12px;background:var(--paper)}
+.hours-grid dt{font-size:11px;color:var(--muted);line-height:1.5}
+.hours-grid dd{margin:2px 0 0;font:800 24px/1.2 Arial,var(--sans);color:var(--brand-navy)}
+#main .hours-grid dd small{font:700 12px var(--sans);margin-left:3px;color:inherit}
+.hours-grid .total{background:var(--brand-navy);border-color:var(--brand-navy)}
+.hours-grid .total dt,.hours-grid .total dd{color:#fff}
+#main .course-main .course-cert{font-size:12px;line-height:1.8;color:#4b5559;margin:0 0 4px}
+.course-main .plain-details{border-bottom:0}
+#course .course-main .list li{font-size:14px;line-height:1.8;margin:4px 0}
+
+.schedule-sim{margin:24px 0 0;padding:22px 14px 18px;background:var(--sage);border-radius:6px;scroll-margin-top:24px}
+.schedule-sim h3.icon-heading{display:flex;align-items:center;font-family:var(--gentle-serif);font-size:21px;color:var(--brand-navy);margin:0 0 14px}
+.schedule-sim h3.icon-heading>.guide-icon{width:30px;height:30px;margin-right:8px}
+#main .schedule-sim .sim-formula{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;margin:0 0 14px;font-size:13px;font-weight:700;color:var(--brand-navy);line-height:1.4}
+.sim-formula span{background:#fff;border-radius:4px;padding:6px 9px;white-space:nowrap}
+.sim-formula b{font:800 20px/1 Arial,var(--sans);color:var(--brand-red);margin:0 2px}
+.sim-formula i{font-style:normal;color:var(--brand-red);font-weight:800}
+.sim-patterns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sim-card{background:#fff;border:1px solid #c3ccbd;border-radius:6px;padding:14px 8px 12px;text-align:center}
+.sim-card.is-fast{border:2px solid var(--brand-red);padding:13px 7px 11px}
+#main .sim-card p{margin:0}
+#main .sim-card .sim-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--brand-navy);border-radius:20px;padding:2px 10px;line-height:1.6}
+#main .sim-card.is-fast .sim-tag{background:var(--brand-red)}
+.sim-card h4{font-size:15px;line-height:1.5;color:var(--brand-navy);margin:10px 0 6px}
+#main .sim-card .sim-result{font-size:15px;font-weight:700;color:var(--brand-navy);line-height:1.2}
+.sim-result b{font:800 40px/1 Arial,var(--sans);color:var(--brand-red);margin:0 2px}
+#main .sim-card .sim-detail{font-size:11px;line-height:1.6;color:#4b5559;margin-top:8px}
+.sim-times{margin:14px 0 0;text-align:center}
+#main .sim-times p{font-size:13px;line-height:1.7;margin:0;color:var(--brand-navy)}
+.sim-times ul{list-style:none;margin:8px 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#course .sim-times li{display:flex;align-items:center;justify-content:center;gap:6px;background:#fff;border-radius:4px;padding:8px 4px;margin:0;font-size:15px;font-weight:700;color:var(--brand-navy);line-height:1.4}
+.sim-times .guide-icon{width:24px;height:24px}
+#main .schedule-sim .fine{margin:10px 0 0;font-size:11px}
+
+.value-box{margin:24px 0 0;padding:20px 16px 8px;background:var(--white);border:1px solid var(--line);border-left:4px solid var(--brand-navy)}
+.value-box h3{font-family:var(--gentle-serif);font-size:20px;line-height:1.6;color:var(--brand-navy);margin:0 0 12px}
+#main .value-box>p{font-size:15px;line-height:1.9;margin:0 0 14px}
+.value-list{list-style:none;margin:0;padding:0;display:grid}
+#course .value-list li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:center;padding:8px 0;margin:0;border-top:1px dotted #c7cfbf}
+.value-list .guide-icon{width:34px;height:34px}
+.value-list b{display:block;font-size:15px;color:var(--brand-navy);line-height:1.5}
+.value-list div>span{display:block;font-size:12px;line-height:1.6;color:#4b5559}
+
+#course details.upper-courses{margin:26px 0 0;border:1px solid #c9d0de;border-top:3px solid var(--brand-navy);background:#f3f5fa}
+#course .upper-courses>summary{padding:20px 52px 20px 18px}
+#course .upper-courses>summary:after{display:grid;place-items:center;right:14px;width:30px;height:30px;border-radius:50%;background:var(--brand-navy);color:#fff;font-size:23px;line-height:1}
+#course .upper-courses>summary .eyebrow{display:inline-block;margin:0 0 6px;padding:3px 8px;background:#fff;border:1px solid #b9c2d6;font-size:11px;letter-spacing:.04em;color:var(--brand-navy)}
+.upper-courses>summary h3{font-size:18px;color:var(--brand-navy);line-height:1.6}
+.upper-courses>summary .upper-sub{display:block;font-size:13px;line-height:1.6;color:#46565c}
+.upper-courses>summary .detail-cue{margin-top:8px}
+.upper-courses>.details-body{padding:0 16px 22px}
+#main .upper-courses .details-body>p{font-size:14px;line-height:1.85}
+.upper-course{background:#fff;border:1px solid #d6dbe6;border-radius:4px;padding:16px 14px;margin:0 0 14px;scroll-margin-top:24px}
+#main .upper-course p{font-size:14px;line-height:1.85;margin:0 0 8px}
+#main .upper-course p.course-label{display:block;font-size:11px;font-weight:700;color:var(--brand-red);margin:0 0 4px;letter-spacing:.05em}
+.upper-course h4{font-size:18px;color:var(--brand-navy);margin:0 0 8px}
+.upper-course .course-facts{margin:8px 0}
+.upper-course .course-facts>div{padding:9px 0}
+.upper-course .course-facts dd{font-size:15px}
+#main .upper-course .course-facts dd small{display:block;font-size:12px;font-weight:400;color:var(--muted);line-height:1.7}
+.upper-course .list{margin:8px 0 0}
+#course .upper-course .list li{font-size:13px;line-height:1.8;margin:3px 0}
+
+/* ---------- 05 Career ---------- */
+.career-chips{list-style:none;margin:0 0 20px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#career .career-chips li{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:14px 6px 12px;margin:0}
+.career-chips .guide-icon{width:42px;height:42px}
+.career-chips b{font-size:13px;line-height:1.5;color:var(--brand-navy)}
+.support-rows{display:grid;gap:14px;margin:0 0 6px;border-top:2px solid var(--brand-navy);padding-top:18px}
+.support-row{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start}
+.support-row .guide-icon{width:38px;height:38px}
+.support-row h3{font-size:17px;color:var(--brand-navy);margin:0 0 2px}
+#main .support-row p{font-size:14px;line-height:1.8;margin:0}
+#career .plain-details{margin-top:12px}
+
+/* ---------- 06 Instructors ---------- */
+#main #instructors .instructors-lead{font-size:15px;margin:0 0 14px}
+.teacher-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 16px}
+.teacher-mini{min-width:0;text-align:center}
+.teacher-mini img{width:100%;aspect-ratio:.82;object-fit:cover;object-position:50% 22%;border-radius:4px 30px 4px 4px;box-shadow:-3px 3px 0 #e8cdb7;margin:0 0 8px}
+.teacher-mini:nth-child(2) img{border-radius:30px 4px 4px 4px;box-shadow:3px 3px 0 #cfdcbe}
+#main #instructors .teacher-mini .eyebrow{font-size:10px;line-height:1.45;letter-spacing:0;color:var(--brand-red);margin:0 0 2px}
+#instructors .teacher-mini h3{font-family:var(--gentle-serif);font-size:16px;line-height:1.4;color:var(--brand-navy)}
+#instructors .teacher-mini h3 span{display:block;font-size:10px;line-height:1.3;font-weight:500}
+#main #instructors .teacher-mini .teacher-key{font-size:10px;line-height:1.5;color:#46565c;margin:4px 0 0}
+#instructors .teacher-fold>summary,#instructors .advisor-fold>summary{padding:16px 28px 16px 0;font-size:15px;color:var(--brand-navy)}
+#instructors .teacher-more{padding:14px 0 18px;border-top:1px solid #d6dccd}
+#main #instructors .teacher-more .teacher-more-name{font-family:var(--gentle-serif);font-size:18px;font-weight:700;color:var(--brand-navy);margin:0 0 6px;line-height:1.5}
+.teacher-more-name small{display:block;font-family:var(--sans);font-size:11px;font-weight:400}
+#instructors .teacher-more .instructor-credentials{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:4px}
+#instructors .teacher-more .instructor-credentials li{font-size:11px;line-height:1.5;margin:0;padding:2px 6px;background:#eef1e9;border-radius:3px;color:#34454e}
+#instructors .teacher-more h4{font-size:15px;line-height:1.65;color:var(--brand-navy);margin:0 0 8px}
+#main #instructors .teacher-more p:not(.teacher-more-name){font-size:14px;line-height:1.85}
+#instructors .teacher-more p:last-child{margin-bottom:0}
+#instructors .teacher-fold+.advisor-fold{border-top:0}
+#instructors .advisor-fold .advisor{padding:16px 0;border-top:1px solid #d6dccd}
+#instructors .advisor-fold .advisor-head{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;align-items:center;margin-bottom:10px}
+#instructors .advisor-fold .advisor-head img{width:72px;height:88px;border-radius:4px 30px 4px 4px;box-shadow:-3px 3px 0 #e8cdb7}
+#instructors .advisor-fold .advisor-head h3{font-size:18px}
+#main #instructors .advisor-fold .advisor-head .advisor-role{font-size:11px;line-height:1.6;margin-bottom:2px}
+#instructors .advisor-fold .advisor .advisor-message-title{font-size:15px;margin:0 0 8px}
+#main #instructors .advisor-message-body p{font-size:14px;line-height:1.85}
+
+/* ---------- 08 Admission ---------- */
+#main #admission .admission-lead{font-size:15px;line-height:1.9;margin:0 0 16px}
+.admission-flow{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+#admission .admission-flow li{display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:12px;align-items:center;background:var(--white);border:1px solid #c3ccbd;border-radius:4px;padding:12px 14px;margin:0;line-height:1.5}
+.admission-flow .guide-icon{grid-row:1/3;width:34px;height:34px}
+.admission-flow b{font-size:16px;color:var(--brand-navy)}
+.admission-flow span{font-size:12px;line-height:1.6;color:#4b5559}
+#admission .access{margin-top:20px}
+
+/* ---------- Seminar menu and form: same content, less vertical space ---------- */
+#course details.seminar-group{margin-top:14px}
+#course .seminar-group>summary{padding-top:18px;padding-bottom:18px}
+#request-form>label{margin:16px 0}
+#request-form textarea{min-height:110px}
+.contact>h2.title-art-heading{margin:10px 0 16px}
+#request-form .consideration-list{gap:4px}
+
+/* ---------- Clarity-driven additions (2026-11-17) ---------- */
+/* LINE button */
+.button.button-line{background:#06c755;border-color:#06c755;color:#fff;box-shadow:0 4px 0 #04913e;gap:8px}
+.button.button-line:hover{background:#05b04b}
+.button.button-line img{width:28px;height:28px;flex:none;border-radius:6px}
+#main .section-cta .cta-doc{justify-self:center;font-size:13px}
+/* First view: key facts */
+.hero-facts{margin:0 18px 14px;background:#fff;border:1px solid #e3d9c8;border-radius:6px;overflow:hidden}
+.hero-facts ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.hero-facts li{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px 4px;line-height:1.3;min-width:0}
+.hero-facts li+li{border-left:1px solid #eee5d6}
+.hero-facts small{font-size:10px;color:var(--muted)}
+.hero-facts b{font-size:17px;font-weight:800;color:var(--brand-red);white-space:nowrap;letter-spacing:-.02em}
+.hero-facts li:last-child b{font-size:13px;color:var(--brand-navy);padding:3px 0}
+.hero-facts span{font-size:10px;color:var(--brand-navy);font-weight:700}
+.hero-facts a{display:block;text-align:center;font-size:13px;font-weight:700;color:#fff;background:var(--brand-navy);padding:9px 8px}
+.hero-photo-link{display:block}
+/* FAQ with answers open */
+#main #faq .faq-lead{font-size:15px;margin:0 0 14px}
+.qa-list{display:grid;gap:10px}
+.qa{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:14px 14px 12px}
+.qa h3{display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px;align-items:start;font-size:16px;line-height:1.6;color:var(--brand-navy);margin:0 0 8px}
+.qa h3>span,.qa-a>span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;font:800 14px/1 Arial,var(--sans);color:#fff;background:var(--brand-navy)}
+.qa-a{display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px;align-items:start}
+.qa-a>span{background:var(--brand-red)}
+#main #faq .qa-a p{font-size:14px;line-height:1.85;margin:0}
+#main #faq .qa-more{display:inline-block;margin-top:6px;font-size:13px;font-weight:700;color:var(--brand-navy);border-bottom:1px solid #abb5cf}
+/* Form: short 見学 booking */
+#main #contact .form-intro{font-size:14px;line-height:1.8}
+.form-intro b{color:var(--brand-navy)}
+
+/* ---------- Floating actions ---------- */
+.rail-media{display:none}
+@media(min-width:1000px){
+.rail-brand img{margin-bottom:16px}
+.desktop-request>p.rail-media{display:flex;align-items:center;gap:8px;margin:0 0 20px;padding:8px 10px;background:var(--brand-red);color:#fff;border-radius:6px;font-size:13px;font-weight:800;line-height:1.4}
+.rail-media .guide-icon{width:24px;height:24px;color:#fff}
+.rail-media .guide-icon .accent{stroke:#ffd9a8}
+.rail-cta .button+.button{margin-top:12px}
+}
+@media(min-width:1000px) and (max-height:900px){
+.rail-kicker,.rail-cta .small-note{display:none}
+.desktop-request h2{margin-bottom:12px}
+.rail-cta{margin:16px 0 12px}
+.rail-line{margin:10px 0 12px}
+.rail-access{margin-top:16px!important}
+}
+@media(max-width:999px){
+.mobile-fixed{padding:9px 10px calc(10px + env(safe-area-inset-bottom));gap:8px}
+.mobile-fixed .button{flex:1 1 0;min-width:0;min-height:50px;padding:8px 6px;font-size:15px;gap:6px;white-space:nowrap}
+.mobile-fixed .button.button-line img{width:26px;height:26px}
+.mobile-fixed .button.button-line{box-shadow:0 3px 0 #04913e}
+/* LINE is in the bar itself, so the separate floating LINE icon is not needed on phones. */
+.tbcc-social-float{display:none}
+}
+@media(max-width:359px){.mobile-fixed .button{font-size:13px}}
+
+/* 見学希望日の注意書き */
+#main .experience-fields .visit-note{font-size:12px;line-height:1.7;margin:2px 0 0;color:#5b5f55}
+
+/* 見学欄の見出しが枠の上にはみ出さないよう、枠の内側に収める */
+#main .experience-fields{padding-top:18px!important}
+#main .experience-fields legend{float:left;width:100%;padding:0;margin:0 0 14px;line-height:1.5}
+#main .experience-fields legend+label{clear:both}
+
+/* 一括申込のお得感 */
+#main .bundle-price{display:block;padding:12px 12px 10px;border:2px dashed #d9432f;border-radius:8px;background:#fff6e6;margin-top:4px}
+#main .bundle-price>span{display:block}
+#main .bundle-badge{display:inline-block!important;background:#d9432f;color:#fff;font-weight:800;font-size:13px;padding:3px 10px;border-radius:50px;margin-bottom:6px}
+#main .bundle-main{font-weight:700;font-size:15px;line-height:1.4}
+#main .bundle-main strong{color:#d9432f;font-size:34px;line-height:1.1;margin:0 2px}
+#main .bundle-main strong small{font-size:16px;display:inline;margin:0}
+#main .bundle-main em{font-style:normal;font-size:12px}
+#main .bundle-was{font-size:13px;margin-top:4px}
+#main .bundle-was s{color:#777}
+#main .bundle-was b{color:#d9432f;background:linear-gradient(transparent 60%,#ffe66b 60%)}
+#main .bundle-price>small{display:block;margin-top:4px}
+
+#main .course-facts .bundle-main strong small{display:inline!important;font-size:15px;margin:0}
+#main .course-facts .bundle-main{white-space:nowrap}
+#main .course-facts .bundle-main strong{font-size:30px}
+#main .course-facts .bundle-was{font-size:12.5px}
+#main .course-facts .bundle-was s{white-space:nowrap}
+
+/* 創設者・専門医：写真と見出しは常時表示、本文だけタブで開く */
+#main .advisor-open{background:transparent}
+#main .advisor-open .advisor-title{font-size:17px;font-weight:800;color:#1c2b5a;margin:0 0 6px;padding:0 0 12px;border-bottom:1px solid #d9d9cc}
+#main .advisor-msg{margin-top:6px;border-top:1px dashed #cfd5c4}
+#main .advisor-msg>summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;list-style:none;padding:12px 2px;font-size:14px;font-weight:700;color:#1c2b5a}
+#main .advisor-msg>summary::-webkit-details-marker{display:none}
+#main .advisor-msg>summary::after{content:"+";font-size:20px;font-weight:400;line-height:1}
+#main .advisor-msg[open]>summary::after{content:"2"}
+#main .advisor-msg[open]>summary .msg-open{display:none}
+#main .advisor-msg:not([open])>summary .msg-close{display:none}

@@ -1,0 +1,168 @@
+/* V25 通販・サプリ風デザイン（2026-11-17）
+   写真・文章はV24のまま。見た目だけを、太い文字・黄色マーカー・赤いリボン・
+   オレンジの大きなボタン・吹き出し・バッジで「通販LP」の作りに寄せる。最後に読み込む。 */
+
+:root{--ts-red:#e60012;--ts-red-dark:#b8000e;--ts-orange:#ff6a00;--ts-orange-dark:#d94a00;--ts-yellow:#ffe100;--ts-yellow-pale:#fff7c2;--ts-cream:#fffaf0;--ts-pink:#fff0f0;--ts-navy:#152756;--ts-ink:#1f1f1f}
+
+/* ---------- 全体 ---------- */
+.mobile-page{background:#fff}
+#main .section{border-top:0}
+body{color:var(--ts-ink)}
+main .section .body-keyword,#main .body-keyword{color:var(--ts-red);background:linear-gradient(transparent 58%,var(--ts-yellow) 58%,var(--ts-yellow) 92%,transparent 92%);font-weight:800;padding:0 1px}
+
+/* ---------- ボタン：オレンジのグラデーション＋光が走る ---------- */
+.button{position:relative;overflow:hidden;background:linear-gradient(180deg,#ff8a1f 0%,var(--ts-orange) 55%,#f25500 100%);border:0;border-radius:999px;box-shadow:0 5px 0 var(--ts-orange-dark),0 8px 16px #ff6a0040;color:#fff;font-weight:900;letter-spacing:.04em;text-shadow:0 1px 1px #0003}
+.button:hover{background:linear-gradient(180deg,#ff9b3d 0%,#ff7a17 55%,#f26100 100%);transform:translateY(1px);box-shadow:0 4px 0 var(--ts-orange-dark),0 6px 12px #ff6a0040}
+.button::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,#ffffff8c,transparent);transform:skewX(-20deg);animation:ts-shine 3.2s ease-in-out infinite}
+@keyframes ts-shine{0%,60%{left:-60%}100%{left:130%}}
+.button.button-outline{background:#fff;color:var(--ts-orange-dark);border:3px solid var(--ts-orange);box-shadow:0 4px 0 #f3c9a8;text-shadow:none}
+.button.button-outline::after{display:none}
+.button.button-line{background:linear-gradient(180deg,#22d36b,#06c755 60%,#05b04b);box-shadow:0 5px 0 #04913e,0 8px 16px #06c75540}
+.unified-submit{position:relative;overflow:hidden;background:linear-gradient(180deg,#ff8a1f,var(--ts-orange) 55%,#f25500)!important;box-shadow:0 5px 0 var(--ts-orange-dark)!important;font-size:19px!important;font-weight:900;letter-spacing:.06em}
+.unified-submit::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,#ffffff8c,transparent);transform:skewX(-20deg);animation:ts-shine 3.2s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.button::after,.unified-submit::after{animation:none;display:none}}
+
+/* ---------- ヘッダーと実績バー ---------- */
+.site-header{border-top:5px solid var(--ts-red);border-bottom:0!important}
+.header-consult{background:var(--ts-red);color:#fff!important;border:0;border-radius:999px;padding:6px 12px!important;font-weight:800}
+.header-consult span{color:var(--ts-yellow)!important}
+.trust-bar{background:linear-gradient(90deg,#0f1f4a,var(--ts-navy))}
+.trust-bar .trust-media{background:var(--ts-red)}
+.trust-stat b{color:var(--ts-yellow);font-size:24px}
+.trust-media b{color:var(--ts-yellow)}
+
+/* ---------- FV ---------- */
+.hero .hero-working{border-left:6px solid var(--ts-red)!important;box-shadow:4px 4px 0 var(--ts-yellow)!important}
+.hero-working>p{background:linear-gradient(transparent 60%,var(--ts-yellow) 60%);display:inline;font-weight:900}
+.hero-facts{border:3px solid var(--ts-red);border-radius:10px;box-shadow:0 4px 0 #f6c7c7}
+.hero-facts li{background:var(--ts-cream)}
+.hero-facts b{font-size:22px;font-weight:900;color:var(--ts-red)}
+.hero-facts li:last-child b{font-size:14px}
+.hero-facts small{font-weight:700;color:#555}
+.hero-facts a{background:linear-gradient(180deg,#ff8a1f,var(--ts-orange));font-size:15px;font-weight:900;letter-spacing:.04em;padding:11px 8px}
+.hero .hero-photo{position:relative;transform:none!important;border:0!important;box-shadow:none!important;margin:0 14px 6px!important}
+.hero .hero-photo img{border-radius:8px}
+.bursts{position:absolute;inset:0;pointer-events:none}
+.burst{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;width:88px;height:88px;text-align:center;line-height:1.15;color:#fff;clip-path:polygon(50% 0%,61% 12%,75% 6%,79% 21%,94% 25%,88% 39%,100% 50%,88% 61%,94% 75%,79% 79%,75% 94%,61% 88%,50% 100%,39% 88%,25% 94%,21% 79%,6% 75%,12% 61%,0% 50%,12% 39%,6% 25%,21% 21%,25% 6%,39% 12%);transform:rotate(-8deg)}
+.burst small{font-size:10px;font-weight:700}
+.burst b{font-size:19px;font-weight:900;letter-spacing:-.02em}
+.burst-red{top:-14px;left:-6px;background:var(--ts-red)}
+.burst-yellow{top:-10px;right:-6px;background:var(--ts-yellow);color:var(--ts-red);transform:rotate(8deg)}
+.burst-yellow b{font-size:17px}
+.hero-photo figcaption{border-left:4px solid var(--ts-red)!important}
+.hero>.icon-benefits{background:var(--ts-cream);border:0}
+.icon-benefits a{color:var(--ts-navy);font-weight:800}
+.icon-benefits .guide-icon{background:#fff;border-radius:50%;padding:7px;box-shadow:0 3px 0 #f1dcc2}
+
+/* ---------- お悩み ---------- */
+.worry{position:relative;background:#eef2f7;padding:34px 22px 40px;text-align:center}
+.worry::after{content:"";position:absolute;left:50%;bottom:-22px;transform:translateX(-50%);border:22px solid transparent;border-top-color:#eef2f7;border-bottom:0;z-index:1}
+.worry-kicker{font-size:13px;color:#555;margin:0 0 4px;font-weight:700}
+.worry h2{font-family:var(--sans);font-size:25px;font-weight:900;line-height:1.5;color:var(--ts-navy);margin:0 0 18px}
+.worry ul{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:8px;text-align:left}
+.worry li{position:relative;background:#fff;border-radius:8px;padding:12px 12px 12px 46px;font-size:15px;font-weight:700;line-height:1.6;box-shadow:0 2px 0 #d5dde8}
+.worry li::before{content:"";position:absolute;left:14px;top:50%;width:20px;height:20px;margin-top:-10px;border:2px solid var(--ts-red);border-radius:3px;background:#fff}
+.worry li::after{content:"";position:absolute;left:19px;top:50%;width:12px;height:6px;margin-top:-6px;border-left:3px solid var(--ts-red);border-bottom:3px solid var(--ts-red);transform:rotate(-45deg)}
+.worry li b{color:var(--ts-red)}
+.worry-answer{margin:0;line-height:1.5}
+.worry-answer span{display:block;font-size:15px;font-weight:700;color:var(--ts-navy)}
+.worry-answer b{display:inline-block;margin-top:4px;font-size:22px;font-weight:900;color:var(--ts-red);background:linear-gradient(transparent 60%,var(--ts-yellow) 60%)}
+
+/* ---------- 見出し：赤いリボン＋黄色の下線 ---------- */
+#main .section-title>.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--ts-red);color:#fff!important;padding:5px 14px 5px 6px;border-radius:999px;font-weight:900!important;letter-spacing:.08em}
+#main .section-title>.eyebrow>span{background:#fff!important;color:var(--ts-red)!important;border-radius:999px;padding:2px 9px!important;font:900 15px/1.2 Arial,var(--sans)!important;font-style:normal!important;margin:0!important}
+#main .section-title{text-align:left;padding-bottom:10px;background:linear-gradient(transparent calc(100% - 6px),var(--ts-yellow) calc(100% - 6px))}
+#course .section-title h2.course-title{font-family:var(--sans);font-weight:900;font-size:30px;color:var(--ts-navy);letter-spacing:0}
+#course .course-title em{color:var(--ts-red);font-size:1.45em;background:linear-gradient(transparent 62%,var(--ts-yellow) 62%)}
+
+/* セクションの背景を交互に */
+#faq{background:#fff}
+#about{background:var(--ts-cream)}
+#graduate{background:var(--ts-pink)}
+#learning{background:#fff}
+#course{background:var(--ts-cream)}
+#career{background:#fff}
+#instructors{background:#f4f7fb}
+#admission{background:#fff}
+#contact{background:var(--ts-yellow-pale)!important}
+
+/* ---------- Q&A ---------- */
+.qa{background:#fff;border:2px solid #f1e4cf;border-radius:10px;box-shadow:0 3px 0 #f1e4cf}
+.qa h3{font-weight:900;color:var(--ts-ink)}
+.qa h3>span{background:var(--ts-red)}
+.qa-a>span{background:var(--ts-navy)}
+#main #faq .qa-more{color:var(--ts-orange-dark);border-bottom-color:var(--ts-orange)}
+
+/* ---------- 未経験8割 ---------- */
+#about .beginner-note.beginner-highlight{background:#fff;border:3px solid var(--ts-red);border-radius:12px;box-shadow:0 4px 0 #f6c7c7}
+#about .beginner-highlight strong{color:var(--ts-red);font-weight:900}
+.learner-chips li{background:#fff!important;border:2px solid var(--ts-yellow)!important}
+
+/* ---------- 卒業生の声：吹き出し ---------- */
+#graduate .voice.voice-card{background:#fff;border:0;border-radius:12px;box-shadow:0 4px 14px #e6000014;padding-top:16px}
+#graduate .voice-card h3{position:relative;background:var(--ts-yellow-pale);border-radius:10px;padding:12px 14px;font-family:var(--sans);font-weight:900;font-size:16px;color:var(--ts-ink)}
+#graduate .voice-card h3::before{content:"";position:absolute;top:-10px;left:28px;border:10px solid transparent;border-bottom-color:var(--ts-yellow-pale);border-top:0}
+.voice-path .now dt{background:var(--ts-red)}
+#main #graduate .voice-meta .voice-name{font-family:var(--sans);font-weight:900}
+
+/* ---------- 学び方：番号を大きな丸に ---------- */
+#learning .learn-steps li{border:2px solid #ffe0c2;border-radius:10px;box-shadow:0 3px 0 #ffe0c2}
+#learning .flow-number{background:var(--ts-orange);width:34px;height:34px;font-weight:900}
+.learn-steps li:not(:last-child)::after{border-left:3px dotted var(--ts-orange)}
+
+/* ---------- コース・料金 ---------- */
+.course-main{position:relative;border:4px solid var(--ts-red);border-radius:12px;box-shadow:0 6px 0 #f6c7c7}
+.course-main::before{content:"まずはここから！";position:absolute;top:12px;left:-6px;z-index:2;background:var(--ts-red);color:#fff;font-weight:900;font-size:14px;padding:6px 14px 6px 12px;border-radius:0 4px 4px 0;box-shadow:0 2px 0 var(--ts-red-dark)}
+.course-main .photo-course-label{background:var(--ts-yellow)!important;color:var(--ts-ink)!important;font-weight:900}
+.course-main h3.icon-heading{font-weight:900;font-size:20px;letter-spacing:-.02em}
+#main .price-box .price-note{font-size:11px}
+#course .seminar-group>summary h3{font-size:19px}
+.price-box{position:relative;background:var(--ts-yellow-pale);border:3px dashed var(--ts-red);border-radius:10px}
+#main .price-box .price-label{background:var(--ts-red);border-radius:999px;padding:6px 10px}
+.price-value b{font-size:58px;color:var(--ts-red);text-shadow:2px 2px 0 #fff}
+.hours-grid>div{background:#fff;border:2px solid #f1e4cf}
+.hours-grid .total{background:var(--ts-red);border-color:var(--ts-red)}
+.schedule-sim{background:#fff;border:3px solid var(--ts-navy);border-radius:12px}
+.schedule-sim h3.icon-heading{font-family:var(--sans);font-weight:900;font-size:22px}
+.sim-formula span{background:var(--ts-yellow-pale)!important;border:2px solid #f3e3a0}
+#course .sim-times li{background:var(--ts-cream);border:2px solid #f1e4cf}
+.sim-card{border:2px solid #d9dfeb;border-radius:10px}
+.sim-card.is-fast{border:3px solid var(--ts-red);background:var(--ts-yellow-pale);box-shadow:0 4px 0 #f6c7c7}
+.sim-result b{font-size:46px}
+.value-box{border:0;border-radius:12px;background:#fff;padding:0 0 8px;overflow:hidden;box-shadow:0 4px 14px #15275614}
+.value-box h3{font-family:var(--sans);font-weight:900;background:var(--ts-navy);color:#fff;padding:14px 16px;margin:0 0 12px;font-size:18px;text-align:center}
+#main .value-box>p{padding:0 16px}
+.value-list{padding:0 16px}
+#course .value-list li{border-top:0;background:var(--ts-cream);border-radius:8px;margin:0 0 8px;padding:10px}
+.value-list b{font-weight:900}
+
+/* ---------- CTA ブロック ---------- */
+.section-cta{background:linear-gradient(180deg,#fff,var(--ts-yellow-pale));border:3px solid var(--ts-orange);border-radius:14px;box-shadow:0 5px 0 #f3c9a8}
+#main .section-cta p.section-cta-lead{font-family:var(--sans);font-weight:900;font-size:18px;color:var(--ts-ink)}
+#main .section-cta p.cta-bubble{margin:0 0 -4px;font-size:14px;font-weight:900;color:var(--ts-red);letter-spacing:.04em;line-height:1.4}
+.section-cta .button{min-height:60px;font-size:17px}
+
+/* ---------- 就職・講師・入学相談 ---------- */
+.career-chips li{border:2px solid #ffe0c2!important;box-shadow:0 3px 0 #ffe0c2}
+.support-rows{border-top:4px solid var(--ts-red)}
+.teacher-mini img{border-radius:50%!important;aspect-ratio:1!important;box-shadow:0 0 0 4px #fff,0 0 0 7px var(--ts-yellow)!important}
+#admission .admission-flow li{border:2px solid #ffe0c2;border-radius:10px}
+.access a.phone-link{color:var(--ts-red)!important;font-weight:900}
+
+/* ---------- フォーム ---------- */
+#contact>.eyebrow{display:inline-block;background:var(--ts-red);color:#fff!important;padding:4px 14px;border-radius:999px;font-weight:900}
+#main #contact>p:not(.eyebrow){font-size:14px;font-weight:700}
+#request-form{background:#fff;border-radius:14px;padding:18px 16px 22px;box-shadow:0 4px 14px #e6000014;border:3px solid var(--ts-red)}
+#request-form .request-purpose-option:has(input:checked){background:var(--ts-yellow-pale);border:2px solid var(--ts-red)}
+#request-form label>span>b,#request-form legend b{background:var(--ts-red)!important;color:#fff!important}
+
+/* ---------- 下部固定バー ---------- */
+@media(max-width:999px){
+.mobile-fixed{background:#fffffff2;border-top:3px solid var(--ts-red)!important}
+.mobile-fixed .button{font-size:16px;font-weight:900}
+}
+/* PC左欄 */
+@media(min-width:1000px){
+.desktop-request h2{font-family:var(--sans)!important;font-weight:900!important;color:var(--ts-navy)!important}
+.desktop-toc>a.active>span{color:var(--ts-red)}
+}

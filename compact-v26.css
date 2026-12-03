@@ -1,0 +1,241 @@
+/* V26 通販風・短縮版（2026-11-18）。Clarityで読まれていない部分を削った分のスタイル。最後に読み込む。 */
+
+/* 見出し：文字画像の代わりの文字見出し */
+#main .section-title h2.text-heading,#contact h2.text-heading{font-family:var(--sans);font-size:24px;line-height:1.5;font-weight:900;color:var(--ts-navy);letter-spacing:.01em;margin:4px 0 0;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+#contact h2.text-heading{font-size:26px;margin:12px 0 8px}
+#main .section-title{margin-bottom:16px}
+
+/* 未経験8割：小さな帯 */
+#about.about-compact{padding-top:22px;padding-bottom:26px}
+.beginner-band{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:14px;align-items:center;background:#fff;border:3px solid var(--ts-red);border-radius:12px;padding:12px 16px;box-shadow:0 4px 0 #f6c7c7}
+.beginner-band p{margin:0}
+#main .beginner-band .bb-label{grid-column:1;font-size:12px;font-weight:800;color:var(--ts-navy);line-height:1.4}
+#main .beginner-band .bb-num{grid-column:1;grid-row:2;font-size:16px;font-weight:900;color:var(--ts-navy);line-height:1}
+.bb-num b{font:900 52px/1 Arial,var(--sans);color:var(--ts-red);margin:0 2px}
+#main .beginner-band .bb-text{grid-column:2;grid-row:1/3;font-size:15px;font-weight:800;line-height:1.7;color:var(--ts-ink)}
+#about .learner-chips{margin-top:12px}
+#main #about .fine{margin:8px 0 0;font-size:11px}
+
+/* 価値の説明：3行のチェック */
+.value-checks{list-style:none;margin:0 16px 8px;padding:0;display:grid;gap:6px}
+#course .value-checks li{position:relative;margin:0;padding:8px 10px 8px 36px;background:var(--ts-cream);border-radius:8px;font-size:15px;font-weight:800;line-height:1.5;color:var(--ts-navy)}
+#course .value-checks li::before{content:"";position:absolute;left:12px;top:50%;width:12px;height:6px;margin-top:-6px;border-left:3px solid var(--ts-red);border-bottom:3px solid var(--ts-red);transform:rotate(-45deg)}
+
+/* 就職先の例（よくある質問の中） */
+#faq .qa-detail{margin-top:6px;border-top:1px dashed #e3d5bd;border-bottom:0}
+#faq .qa-detail>summary{font-size:13px;padding:10px 28px 6px 0;color:var(--ts-orange-dark)}
+#main #faq .qa-detail p{font-size:13px;line-height:1.8}
+
+/* アクセスだけの帯 */
+#admission.access-only{padding-top:26px;padding-bottom:26px}
+#admission.access-only .access{margin-top:0;padding-top:0}
+
+/* FV背景：案AA-10（2026-11-19）紺のストライプ＋傾けた白カード＋特大「約8割」＋NHKバッジ＋テープ2本 */
+.hero .hero-copy{position:relative;overflow:hidden;padding:30px 22px 22px;background:repeating-linear-gradient(-35deg,#16255a 0 26px,#1d3070 26px 52px)!important}
+.hero .hero-copy>.hero-art-title{position:relative;z-index:1;margin:0;background:#fff;padding:14px 10px 8px;transform:rotate(-2deg);box-shadow:8px 8px 0 #e60012}
+.hero .hero-copy>.hero-art-title img{transform:rotate(2deg)}
+.hero .hero-copy>.hero-working{position:relative;z-index:1;margin-top:22px}
+.hero .hero-pop .hero-badge{position:absolute;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.05;font-weight:900;text-align:center;clip-path:polygon(50% 0,58% 14%,72% 4%,74% 20%,90% 14%,86% 30%,100% 32%,90% 45%,100% 56%,86% 62%,92% 78%,75% 76%,72% 93%,58% 84%,50% 100%,42% 84%,28% 93%,25% 76%,8% 78%,14% 62%,0 56%,10% 45%,0 32%,14% 30%,10% 14%,26% 20%,28% 4%,42% 14%)}
+.hero .hero-badge-num{right:-6px;top:4px;width:130px;height:130px;background:#ffe600;color:#e60012;transform:rotate(10deg)}
+.hero .hero-badge-num small{font-size:12px;color:#16255a}
+.hero .hero-badge-num b{font:900 58px/.9 Arial,var(--sans);letter-spacing:-.04em}
+.hero .hero-badge-num b em{font-style:normal;font-size:22px;letter-spacing:0}
+.hero .hero-badge-nhk{left:-6px;top:4px;width:106px;height:106px;background:#e60012;color:#fff;transform:rotate(-10deg)}
+.hero .hero-pop .hero-badge-nhk small{font-size:15px;font-weight:900;color:#fff!important;letter-spacing:.02em;margin-bottom:2px;text-shadow:0 1px 0 #8a0d12}
+.hero .hero-badge-nhk b{font-size:24px}
+.hero .hero-pop .hero-tape{position:relative;z-index:4;margin:0 -60px;text-align:center;font-size:16px;font-weight:900;line-height:1.4;padding:6px 0;letter-spacing:.06em}
+.hero .hero-tape-1{margin-top:24px!important;background:#ffe600;color:#16255a;transform:rotate(-4deg);box-shadow:0 3px 0 #c9a400}
+.hero .hero-tape-2{margin-top:2px!important;background:#e60012;color:#fff;transform:rotate(3deg);box-shadow:0 3px 0 #8a0d12}
+.hero .hero-tape-2 b{color:#ffe600}
+/* 写真の赤い爆発バッジ「未経験から」を読みやすく（2026-11-30） */
+.hero .hero-photo .burst-red small{font-size:13px;font-weight:900;color:#fff!important;letter-spacing:.02em;margin-bottom:1px;text-shadow:0 1px 0 #8a0d12}
+/* 英語の見出しラベルを廃止し、日本語の見出しを赤いラベルの中に入れる（2026-11-30） */
+#main .section-title>h2.eyebrow-heading,#contact>h2.eyebrow-heading{display:inline-flex;align-items:center;gap:10px;margin:0;padding:8px 18px 8px 8px;border-radius:28px;background:var(--ts-red);color:#fff!important;font-family:var(--sans)!important;font-size:19px!important;line-height:1.45!important;font-weight:900!important;letter-spacing:.02em!important;text-align:left;word-break:keep-all;overflow-wrap:anywhere}
+#main .section-title>h2.eyebrow-heading>span{flex:none;background:#fff!important;color:var(--ts-red)!important;border-radius:999px;padding:2px 9px!important;font:900 15px/1.2 Arial,var(--sans)!important;margin:0!important}
+#main .section-title>h2.eyebrow-heading em{font-style:normal;color:#ffe600;font-size:1.15em;background:none}
+#contact>h2.eyebrow-heading{padding:8px 18px;margin:4px 0 12px}
+.desktop-toc>h2.eyebrow-heading,#completion-dialog h2.eyebrow-heading{display:inline-block;margin:0 0 12px;padding:5px 14px;border-radius:999px;background:var(--ts-red);color:#fff!important;font-family:var(--sans)!important;font-size:15px!important;line-height:1.45!important;font-weight:900!important;letter-spacing:.02em}
+#main .section-title>h2.eyebrow-heading>.eh-text{display:block;font-weight:900;color:#fff}
+/* FV「働きながら」枠：座学・実技のメリットを追加（2026-11-30） */
+.hero .hero-working ul.hw-list li{display:flex;align-items:flex-start;gap:10px;margin-top:6px}
+.hero .hero-working ul.hw-list li>b{flex:none;margin:0;padding:1px 8px;border-radius:4px;background:var(--ts-navy,#16255a);color:#fff;font-size:12px;font-weight:900;line-height:1.7}
+.hero .hero-working ul.hw-list li>span{font-size:13px;line-height:1.6;color:#1c2333}
+.hero .hero-working ul.hw-list li>span em{display:block;font-style:normal;font-weight:900;color:var(--ts-red,#e60012);font-size:13px}
+.hero .hero-working ul.hw-list li>span em::before{content:"\2713";margin-right:4px}
+/* PC目次の番号：高さのそろう数字にする（2026-11-30） */
+.desktop-toc>a>span{flex:none;width:24px;font:800 14px/1 Arial,var(--sans)!important;font-variant-numeric:lining-nums tabular-nums;letter-spacing:.02em}
+/* FV：白カードの下に「めざすは、プロの整体師！」の帯（案B強調版・2026-11-30） */
+#main .hero .hero-copy>p.hero-band{position:relative;z-index:2;display:block;margin:-6px -12px 0;padding:8px 6px 10px;background:#e60012;border-top:4px solid #ffe600;border-bottom:4px solid #ffe600;box-shadow:0 6px 0 #0c1638;transform:rotate(-2deg);text-align:center;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.15;letter-spacing:.04em}
+#main .hero .hero-band span{display:block;font-size:15px;font-weight:900;color:#fff;margin-bottom:2px}
+#main .hero .hero-band b{display:block;font-size:36px;font-weight:900;color:#ffe600;letter-spacing:.03em;text-shadow:3px 3px 0 #0c1638,-2px -2px 0 #0c1638,2px -2px 0 #0c1638,-2px 2px 0 #0c1638,0 3px 0 #0c1638,3px 0 0 #0c1638}
+/* FV上の「NHKで紹介」：星形バッジを外し、上の実績バーの枠を目立たせる（2026-11-30） */
+.trust-bar{grid-template-columns:1.55fr 1fr 1.12fr}
+.trust-bar .trust-media{position:relative;overflow:hidden;gap:6px;padding:9px 8px;background:var(--ts-red)!important;box-shadow:inset 0 0 0 3px #ffe600}
+.trust-bar .trust-media::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:nhk-shine 3.2s ease-in-out infinite}
+@keyframes nhk-shine{0%,55%{left:-60%}100%{left:130%}}
+@media(prefers-reduced-motion:reduce){.trust-bar .trust-media::after{animation:none;display:none}}
+.trust-bar .trust-media .guide-icon{width:28px;height:28px;flex:none}
+.trust-bar .trust-media small{font-size:11px;font-weight:700;color:#fff}
+.trust-bar .trust-media b{font-size:18.5px;font-weight:900;color:#ffe600;letter-spacing:0;text-shadow:2px 2px 0 #8a0d12}
+@media(max-width:359px){.trust-bar .trust-media b{font-size:16px}.trust-bar .trust-media .guide-icon{width:24px;height:24px}}
+/* FV「約8割」バッジ：受講生の約8割が未経験から、と分かる文言に（2026-11-30） */
+.hero .hero-pop .hero-badge-num{right:-16px;top:-12px;width:146px;height:146px;transform:rotate(8deg);line-height:1.1}
+.hero .hero-pop .hero-badge-num small{font-size:12px;font-weight:900;color:#16255a}
+.hero .hero-pop .hero-badge-num b{font:900 50px/.95 Arial,var(--sans);color:#e60012;letter-spacing:-.03em;margin:1px 0}
+.hero .hero-pop .hero-badge-num b i,.hero .hero-pop .hero-badge-num b em{font-style:normal;font-size:17px;letter-spacing:0;font-family:var(--sans)}
+.hero .hero-pop .hero-badge-num strong{display:block;font-size:12.5px;font-weight:900;color:#fff;background:#16255a;padding:2px 6px;border-radius:3px;line-height:1.3}
+/* FVバッジ：案4「経験ゼロでも大丈夫！」（2026-11-30） */
+.hero .hero-pop .hero-badge-num b.w{font:900 31px/1.1 "Hiragino Sans","Hiragino Kaku Gothic ProN",var(--sans);color:#e60012;letter-spacing:.02em;margin:2px 0 4px}
+/* FVバッジ：文字を星の内側に収める（2026-11-30 調整） */
+.hero .hero-pop .hero-badge-num{right:-18px;top:-16px;width:158px;height:158px;transform:rotate(8deg);gap:0}
+.hero .hero-pop .hero-badge-num small{font-size:11.5px;line-height:1.2;margin:0}
+.hero .hero-pop .hero-badge-num b.w{font-size:25px;line-height:1.1;letter-spacing:0;margin:3px 0 5px}
+.hero .hero-pop .hero-badge-num strong{font-size:10.5px;line-height:1.35;padding:2px 6px;letter-spacing:.02em}
+/* 上位コース・専門セミナーの開閉アイコン：＋／−を文字ではなく線で描き、円の中心にそろえる（2026-11-30） */
+#course .upper-courses>summary:after,#course .seminar-group>summary:after{content:""!important;font-size:0!important;color:transparent!important;background:linear-gradient(#fff,#fff) center/14px 2.5px no-repeat,linear-gradient(#fff,#fff) center/2.5px 14px no-repeat,var(--brand-navy)!important}
+#course .upper-courses[open]>summary:after,#course .seminar-group[open]>summary:after{background:linear-gradient(#fff,#fff) center/14px 2.5px no-repeat,var(--brand-navy)!important}
+/* スマホ下部の固定ボタン：左右のバランスをそろえる（2026-11-30） */
+.mobile-fixed .button{display:flex;align-items:center;justify-content:center;gap:7px;font-size:16.5px;letter-spacing:.03em;line-height:1}
+.mobile-fixed .button>img{width:24px;height:24px;flex:none;border-radius:7px;margin:0}
+.mobile-fixed .button>.cta-icon{width:22px;height:22px;flex:none;color:#fff;margin:0}
+.mobile-fixed .button>span{line-height:1;transform:translateY(.5px)}
+@media(max-width:359px){.mobile-fixed .button{font-size:14.5px;gap:5px}.mobile-fixed .button>img{width:20px;height:20px}.mobile-fixed .button>.cta-icon{width:19px;height:19px}}
+/* 下部固定ボタン：見学予約＋資料請求の2段表示（2026-11-30） */
+.mobile-fixed .button>span.cta-2line{display:flex;flex-direction:column;align-items:center;gap:3px;transform:none}
+.mobile-fixed .cta-2line b{font-size:16px;font-weight:900;line-height:1;letter-spacing:.03em}
+.mobile-fixed .cta-2line small{display:block;font-size:10.5px;font-weight:800;line-height:1;letter-spacing:.02em;padding:3px 7px 2px;border-radius:999px;background:#fff;color:#d94a00}
+@media(max-width:359px){.mobile-fixed .cta-2line b{font-size:14.5px}.mobile-fixed .cta-2line small{font-size:9.5px;padding:2px 5px}}
+/* 小さい画面（359px以下）：「働きながら、プロへの道を切り拓く。」を1行に収める（2026-11-30） */
+@media(max-width:359px){.hero .hero-copy>.hero-working{padding-left:12px;padding-right:10px}.hero .hero-copy>.hero-working>p{font-size:14px;letter-spacing:0;white-space:nowrap}}
+/* 卒業生の声：見出しを目立たせる（大きな一言＋赤マーカー＋補足の2段・2026-11-30） */
+#graduate .voice-card h3.vq{display:block;padding:14px 14px 12px 16px;background:#fff7c2;border-left:6px solid var(--ts-red,#e60012);border-radius:4px 12px 12px 4px;box-shadow:0 3px 0 rgba(22,37,90,.12)}
+#graduate .voice-card h3.vq .vq-main{display:block;font:900 20px/1.45 var(--sans);color:var(--ts-navy,#16255a);letter-spacing:.01em}
+#graduate .voice-card h3.vq .vq-main em{font-style:normal;color:var(--ts-red,#e60012);font-size:1.12em;background:linear-gradient(transparent 62%,#ffe600 62%);padding:0 1px}
+#graduate .voice-card h3.vq .vq-sub{display:block;margin-top:6px;font:800 14px/1.5 var(--sans);color:#3a3f4d;letter-spacing:.01em}
+@media(max-width:359px){#graduate .voice-card h3.vq .vq-main{font-size:17.5px}#graduate .voice-card h3.vq .vq-sub{font-size:12.5px}}
+/* 卒業生の声：見出しを「一言1行＋補足1行」の2行に（2026-11-30） */
+#graduate .voice-list{grid-template-columns:minmax(0,1fr)}
+#graduate .voice-card h3.vq{padding:12px 10px 11px 13px;border-left-width:5px}
+#graduate .voice-card h3.vq .vq-main{font-size:19px;line-height:1.4}
+#graduate .voice-card h3.vq .vq-sub{margin-top:4px;font-size:13.5px}
+@media(max-width:374px){#graduate .voice-card h3.vq{padding-left:10px;padding-right:8px}#graduate .voice-card h3.vq .vq-main{font-size:16px}#graduate .voice-card h3.vq .vq-sub{font-size:11.5px;letter-spacing:0}}
+/* お問い合わせ：営業目的のお問い合わせお断りの注記（2026-12-02） */
+#main #contact>p.contact-sales-note{margin:8px 0 14px;font-size:12.5px;line-height:1.65;font-weight:500;color:#5a5f6b}
+/* 営業お断りの注記：もう少し目立たせる（枠なし・太字・2026-12-02） */
+#main #contact>p.contact-sales-note{margin:10px 0 16px;padding:0;background:none;border:0;border-radius:0;font-size:13.5px;line-height:1.6;font-weight:700;color:#2b3040}
+/* FV星バッジ：ドロップシャドウ（星形に切り抜いているため、外側の要素に影を付ける・2026-12-02） */
+.hero .hero-pop .hero-badge-shadow{position:absolute;inset:0;z-index:3;pointer-events:none;filter:drop-shadow(2px 3px 0 rgba(12,22,56,.28)) drop-shadow(0 3px 5px rgba(0,0,0,.12))}
+/* 別バージョン6：ヒーロー直後の「今の仕事に、満足していますか？」ストーリー欄（2026-12-02） */
+#main #story{background:var(--ts-navy,#152756);color:#fff;padding:40px 18px 36px;text-align:left}
+#main #story p.story-kicker{margin:0 0 6px;font:800 14px/1.5 var(--sans);color:#ffe100;letter-spacing:.06em}
+#main #story h2.story-q{margin:0;font:900 27px/1.4 var(--sans);color:#fff;letter-spacing:.01em;word-break:keep-all;overflow-wrap:anywhere}
+#main #story h2.story-q em{font-style:normal;color:#152756;background:#ffe100;padding:0 6px;border-radius:4px;margin:0 2px}
+#main #story p.story-lead{margin:14px 0 22px;font:700 16px/1.8 var(--sans);color:#fff}
+#main #story p.story-lead strong{color:#ffe100;font-weight:900}
+#main #story .story-card{background:#fff;color:#1f1f1f;border-radius:14px;padding:18px 16px 18px;box-shadow:0 6px 0 rgba(0,0,0,.25)}
+#main #story p.story-who{display:flex;align-items:center;gap:8px;margin:0 0 12px;font:800 14px/1.4 var(--sans);color:#152756}
+#main #story p.story-who span{padding:3px 9px;border-radius:999px;background:var(--ts-red,#e60012);color:#fff;font-size:12px;font-weight:900}
+#main #story .story-step{padding:12px 0;border-top:1px dashed #d6d9e0}
+#main #story p.story-label{display:inline-block;margin:0 0 6px;padding:2px 10px;border-radius:4px;font:900 13px/1.5 var(--sans);background:#e9ebf0;color:#4a5060}
+#main #story .story-after p.story-label{background:#152756;color:#fff}
+#main #story p.story-text{margin:0;font:500 15.5px/1.85 var(--sans);color:#3a3f4d}
+#main #story .story-after p.story-text{color:#1f1f1f;font-weight:600}
+#main #story .story-after p.story-text b{font-weight:900;color:var(--ts-red,#e60012);background:linear-gradient(transparent 62%,#ffe100 62%)}
+#main #story p.story-quote{margin:10px 0 0;padding:14px 14px 12px;border-radius:10px;background:#fff7c2;font:900 18.5px/1.5 var(--sans);color:#152756}
+#main #story p.story-quote span{display:block;margin-top:4px;font-size:14px;font-weight:800;color:#3a3f4d}
+#main #story ul.story-voices{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+#main #story ul.story-voices li{position:relative;margin:0;padding:12px 14px 12px 40px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);font:700 15px/1.6 var(--sans);color:#fff}
+#main #story ul.story-voices li::before{content:"\201C";position:absolute;left:12px;top:4px;font:900 34px/1 Georgia,serif;color:#ffe100}
+#main #story ul.story-voices li b{color:#ffe100;font-weight:900}
+#main #story .section-cta{margin-top:22px}
+@media(max-width:359px){#main #story{padding-left:14px;padding-right:14px}#main #story h2.story-q{font-size:23px}#main #story p.story-quote{font-size:16.5px}}
+#main #story ul.story-voices li b{white-space:nowrap}
+/* ストーリー欄：受講生（現役の消防士）のカード（2026-12-02） */
+#main #story .story-card-student{margin-top:16px}
+#main #story .story-card-student p.story-who span{background:#152756}
+#main #story p.story-head{margin:0 0 4px;font:900 18px/1.5 var(--sans);color:#152756}
+@media(max-width:359px){#main #story p.story-head{font-size:16px}}
+/* 別バージョン6：講評を受けた改善（2026-12-02） */
+#main .hero .hero-band.hero-band-q b{font-size:28px;letter-spacing:0;white-space:nowrap}
+@media(max-width:359px){#main .hero .hero-band.hero-band-q b{font-size:23px}#main .hero .hero-band.hero-band-q span{font-size:13.5px}}
+#main #story .story-more{margin:10px 0 0;border-top:1px dashed #d6d9e0}
+#main #story .story-more>summary{padding:12px 28px 4px 0;font:800 14px/1.5 var(--sans);color:#152756;cursor:pointer}
+#main #story .story-more>div{padding-top:0}
+#main #story p.story-note{margin:10px 2px 0;font:500 12px/1.6 var(--sans);color:rgba(255,255,255,.75)}
+#main #story p.story-voices-title{margin:20px 0 0;font:900 14px/1.5 var(--sans);color:#ffe100;letter-spacing:.04em}
+#main #story ul.story-voices{margin-top:8px}
+#main #story ul.story-voices li{padding-left:14px}
+#main #story ul.story-voices li::before{content:none}
+#main #faq a.qa-more{padding:13px 0 6px;margin-top:0}
+#main .section-cta .cta-doc{padding:12px 4px}
+.desktop-toc>a.toc-story>span{font-size:10px!important;color:var(--ts-red,#e60012)}
+/* 別バージョン6：ヒーローの帯を「ひとつでも当てはまったら」心の声の吹き出しに（案2・デザインC・2026-12-02） */
+#main .hero .hero-copy>.hero-check{position:relative;z-index:2;margin:-6px -12px 0;padding:6px 4px 0;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;text-align:left}
+#main .hero .hero-check p,#main .hero .hero-check ul{margin:0;padding:0}
+#main .hero .hero-check p.hc-title{width:max-content;max-width:100%;margin:0 auto 10px;padding:5px 14px;background:#ffe600;color:#0c1638;font-size:15px;line-height:1.4;font-weight:900;transform:rotate(-2deg);box-shadow:3px 3px 0 #0c1638}
+#main .hero .hero-check ul.hc-voices{list-style:none;display:grid;gap:12px}
+#main .hero .hero-check ul.hc-voices li{position:relative;width:86%;margin:0;padding:10px 14px;border-radius:18px;background:#fff;color:#152756;font-size:15.5px;line-height:1.45;font-weight:900;box-shadow:0 3px 0 rgba(0,0,0,.3)}
+#main .hero .hero-check ul.hc-voices li::after{content:"";position:absolute;bottom:-8px;width:16px;height:16px;background:#fff;transform:rotate(45deg)}
+#main .hero .hero-check ul.hc-voices li.l{justify-self:start}
+#main .hero .hero-check ul.hc-voices li.l::after{left:22px}
+#main .hero .hero-check ul.hc-voices li.r{justify-self:end;background:#fff7c2}
+#main .hero .hero-check ul.hc-voices li.r::after{right:22px;background:#fff7c2}
+#main .hero .hero-check p.hc-answer{margin-top:16px;padding:10px 6px 12px;background:#e60012;border-top:4px solid #ffe600;border-bottom:4px solid #ffe600;transform:rotate(-2deg);text-align:center;font-size:25px;line-height:1.25;font-weight:900;color:#ffe600;text-shadow:2px 2px 0 #0c1638;box-shadow:0 6px 0 #0c1638;white-space:nowrap}
+@media(max-width:359px){#main .hero .hero-check ul.hc-voices li{width:92%;font-size:14px;padding:9px 12px}#main .hero .hero-check p.hc-answer{font-size:21px}#main .hero .hero-check p.hc-title{font-size:14px}}
+/* ヒーロー「整体師という、新しい道へ！」：白地＋赤文字＋紺の太枠（結論の帯・案1・2026-12-02） */
+#main .hero .hero-check p.hc-answer{margin-top:18px;padding:12px 6px;background:#fff;border:5px solid #0c1638;border-radius:10px;color:#e60012;font-size:23.5px;letter-spacing:0;text-shadow:none;box-shadow:0 6px 0 #ffe600,0 10px 0 #0c1638;white-space:nowrap;transform:rotate(-2deg)}
+@media(max-width:359px){#main .hero .hero-check p.hc-answer{font-size:19.5px;padding:10px 4px}}
+/* ヒーローの吹き出し・結論の帯：Noto Sans JP（Googleフォント、使う文字だけ読み込み）で読みやすく（フォント案1・2026-12-02） */
+#main .hero .hero-copy>.hero-check,#main .hero .hero-check p,#main .hero .hero-check li{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif}
+#main .hero .hero-check p.hc-title,#main .hero .hero-check ul.hc-voices li{font-weight:700}
+#main .hero .hero-check p.hc-answer{font-weight:800}
+/* FV「働きながら」枠：座学・実技の説明文を見やすく（2026-12-02） */
+#main .hero .hero-working ul.hw-list li>span{font-size:15px;line-height:1.55;font-weight:700;color:#152756;letter-spacing:.01em}
+#main .hero .hero-working ul.hw-list li>span em{margin-top:2px}
+@media(max-width:359px){#main .hero .hero-working ul.hw-list li>span{font-size:13.5px}}
+/* FV：白いカードの背景を施術写真に（写真欄は削除・2026-12-02） */
+#main .hero .hero-copy>h1.hero-art-title{background:linear-gradient(rgba(255,255,255,.62),rgba(255,255,255,.62)),url("images/hero-stylish-clinic-v20-20261014.webp?v=20261104-v22-production") 38% 40%/cover no-repeat,#fff}
+#main .hero .hero-copy>h1.hero-art-title img{filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 4px rgba(255,255,255,.9))}
+/* FV写真背景：小見出し「基礎から実践まで…」を画像から外し、太めの文字＋白いふちで重ねて読みやすく（枠・下地なし・2026-12-02） */
+#main .hero .hero-copy>h1.hero-art-title{position:relative;container-type:inline-size}
+#main .hero .hero-copy>h1.hero-art-title img{clip-path:inset(29% 0 0 0)}
+#main .hero .hero-copy>h1.hero-art-title .hero-kicker-live{position:absolute;left:0;right:0;top:15.5%;display:block;text-align:center;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-weight:700;font-size:4.6cqw;line-height:1.5;letter-spacing:.12em;color:#152756;text-shadow:0 0 2px #fff,0 0 4px #fff,0 0 6px #fff,0 0 10px #fff,0 0 14px rgba(255,255,255,.9);pointer-events:none}
+/* FV：星バッジを外し、小見出しを中央に戻して少し大きく（視認性優先・2026-12-02） */
+#main .hero .hero-copy>h1.hero-art-title .hero-kicker-live{font-size:4.9cqw;top:11.5%;line-height:1.45}
+/* FV：背景を顔の写らない施術写真（AI生成・案3 腰に手のひら・窓の光）に差し替え（2026-12-02） */
+#main .hero .hero-copy>h1.hero-art-title{background:linear-gradient(rgba(255,255,255,.62),rgba(255,255,255,.62)),url("images/hero-hands-window-v26-20261202.webp?v=20261202v") 62% 70%/cover no-repeat,#fff}
+/* ストーリー欄の問いかけ見出し：心の声の吹き出し＋明朝の大きな「満足」＋赤い筆の線（2026-12-03） */
+#main #story{position:relative;overflow:hidden}
+#main #story p.story-kicker{margin:0 0 18px;font:700 15px/1.5 "Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;color:#fff;letter-spacing:.1em}
+#main #story p.story-kicker>span{position:relative;display:inline-block;padding:9px 18px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35)}
+#main #story p.story-kicker>span::before,#main #story p.story-kicker>span::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35)}
+#main #story p.story-kicker>span::before{width:11px;height:11px;left:26px;bottom:-14px}
+#main #story p.story-kicker>span::after{width:6px;height:6px;left:18px;bottom:-23px}
+#main #story h2.story-q{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:900;color:#fff;line-height:1.25;letter-spacing:.04em}
+#main #story h2.story-q .sq-1{display:block;font-size:23px;letter-spacing:.12em;color:rgba(255,255,255,.92)}
+#main #story h2.story-q .sq-2{display:flex;align-items:flex-end;flex-wrap:nowrap;margin-top:4px;white-space:nowrap}
+#main #story h2.story-q em{position:relative;z-index:0;margin:0 4px 0 -2px;padding:0;background:none;border-radius:0;font-style:normal;font-size:60px;line-height:1.1;letter-spacing:.02em;color:#ffe100;text-shadow:0 3px 0 rgba(0,0,0,.25)}
+#main #story h2.story-q em::after{content:"";position:absolute;z-index:-1;left:-4%;right:-6%;bottom:2px;height:16px;background:#e60012;border-radius:60% 30% 50% 40%/70% 50% 60% 40%;transform:rotate(-3deg);opacity:.95}
+#main #story h2.story-q .sq-rest{font-size:26px;padding-bottom:6px}
+#main #story h2.story-q .sq-mark{font-size:44px;line-height:1;color:#ffe100;transform:rotate(10deg);margin-left:2px;padding-bottom:2px}
+#main #story p.story-lead{margin-top:18px}
+@media(max-width:359px){#main #story h2.story-q .sq-1{font-size:20px}#main #story h2.story-q em{font-size:50px}#main #story h2.story-q .sq-rest{font-size:22px}#main #story h2.story-q .sq-mark{font-size:36px}}
+#main #story p.story-kicker{margin-bottom:28px}
+#main #story h2.story-q .sq-mark{margin-left:-10px}
+/* ストーリー欄：見出しの問いに答えるリード（整体師という仕事の魅力＋未経験でも目指せる事実＋先輩の声へのつなぎ・2026-12-03） */
+#main #story .story-lead-v2{margin:22px 0 24px;font-family:var(--sans)}
+#main #story .story-lead-v2 p,#main #story .story-lead-v2 ul{margin:0;padding:0}
+#main #story .story-lead-v2 p.sl-answer{padding-left:14px;border-left:5px solid #ffe100;font:900 23px/1.45 var(--sans);color:#fff;letter-spacing:.02em}
+#main #story .story-lead-v2 p.sl-answer em{font-style:normal;color:#ffe100;background:linear-gradient(transparent 68%,rgba(230,0,18,.85) 68%,rgba(230,0,18,.85) 92%,transparent 92%)}
+#main #story .story-lead-v2 p.sl-body{margin-top:14px;font:700 15.5px/1.85 var(--sans);color:rgba(255,255,255,.95)}
+#main #story .story-lead-v2 p.sl-body b{color:#ffe100;font-weight:900}
+#main #story .story-lead-v2 ul.sl-facts{list-style:none;margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+#main #story .story-lead-v2 ul.sl-facts li{margin:0;padding:10px 8px;border-radius:10px;background:#fff;color:#152756;text-align:center;font:800 12.5px/1.45 var(--sans)}
+#main #story .story-lead-v2 ul.sl-facts li b{display:block;margin-top:2px;font:900 22px/1.2 var(--sans);color:#e60012}
+#main #story .story-lead-v2 p.sl-bridge{margin-top:18px;font:800 16px/1.7 var(--sans);color:#ffe100}
+@media(max-width:359px){#main #story .story-lead-v2 p.sl-answer{font-size:20px}#main #story .story-lead-v2 p.sl-body{font-size:14.5px}#main #story .story-lead-v2 ul.sl-facts li{font-size:11.5px}#main #story .story-lead-v2 ul.sl-facts li b{font-size:19px}}
+#main #story .story-lead-v2 p.sl-answer{font-size:20.5px;white-space:nowrap}
+#main #story .story-lead-v2 p.sl-body{font-size:15px;white-space:nowrap}
+@media(max-width:359px){#main #story .story-lead-v2 p.sl-answer{font-size:18px}#main #story .story-lead-v2 p.sl-body{font-size:13.5px}}
+@media(max-width:359px){#main #story .story-lead-v2 p.sl-answer{font-size:17.5px}#main #story .story-lead-v2 p.sl-body{font-size:13px}}
+#main #story .story-lead-v2 p.sl-answer{padding-left:0;border-left:0}

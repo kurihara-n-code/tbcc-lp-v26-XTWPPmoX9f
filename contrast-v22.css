@@ -1,0 +1,35 @@
+/* V22: stronger contrast while preserving V21 structure and copy. */
+:root{--paper:#fbf7f0;--white:#fffefa;--ink:#202d33;--green:#385a43;--deep:#294936;--sage:#e2ebdb;--peach:#f4e4d4;--muted:#46555b;--line:#bdc9b5;--brand-navy:#152756;--brand-red:#cf3227}
+body{color:#202d33}
+.mobile-page{box-shadow:0 0 52px #172d3a30}
+.site-header{border-bottom:4px solid #172b5b}
+.hero .hero-copy{background:radial-gradient(ellipse at 94% 5%,#f3d9c1,transparent 64%),#fffaf4;padding-top:32px}
+.hero .hero-working{border-left:4px solid #d83a2e;background:#fffdf9;padding:12px 15px;box-shadow:3px 3px 0 #e9dccd}
+.hero .hero-working p{color:#152756;font-weight:800}
+.hero .hero-photo{box-shadow:6px 7px 0 #c4d2b9}
+.hero .hero-photo figcaption{background:#fffdf6;color:#152756;font-weight:800;border-left:4px solid #d83a2e}
+.section{border-top:3px solid #d5decd}
+.section .section-title .eyebrow{color:#1e385f;font-weight:800;letter-spacing:.12em}
+.section .section-title .eyebrow>span{background:#172b5b;color:#fff;border:0;padding:1px 8px;margin-right:10px}
+.section-title h2 img{filter:contrast(1.09) saturate(1.08)}
+main .section p{color:#243339}
+main .section strong.body-keyword{color:#b32d21}
+.button{background:#172b5b;color:#fff;box-shadow:0 4px 0 #0c1736}
+.button:hover{background:#293e72}
+.button-arrow{background:#d83a2e;color:#fff}
+.learning,.contact{background:#e3ecdc}
+#learning .learning-item+.learning-item{border-top-color:#93a990}
+#learning .learning-flow a{border-color:#a2b49d}
+#course details.seminar-group{background:#e4eddf;border-color:#a5ba9c;border-top:4px solid #172b5b}
+#instructors .teacher-profile{border-color:#adbda6}
+.faq-item,.plain-details{border-color:#aebda9}
+.mobile-fixed{background:#fffdf8f5;border-top:2px solid #c4d2bc}
+
+/* Balanced mobile actions: maintain 40px official LINE icon and a clear gap. */
+@media(max-width:999px){
+.mobile-fixed{padding:10px 153px calc(11px + env(safe-area-inset-bottom)) 13px}
+.mobile-fixed .button{min-width:0;gap:8px;font-size:14px}
+.tbcc-social-float{right:max(13px,calc((100vw - 430px)/2 + 13px));bottom:calc(14px + env(safe-area-inset-bottom))}
+.tbcc-social-float .tbcc-social-line{gap:6px;padding:0 5px;min-height:44px;color:#244d37;font-size:12px}
+}
+@media(max-width:359px){.mobile-fixed{padding-right:145px}.mobile-fixed .button{font-size:12px}.tbcc-social-float .tbcc-social-line{font-size:11px}}
